@@ -11,8 +11,9 @@
 
 ## 💡 Useful Links
 
-- [GitHub Repository](https://github.com/your-repo)
-- [Issues](https://github.com/your-repo/issues)
-- [Pull Requests](https://github.com/your-repo/pulls)
+- [GitHub Repository](https://github.com/KMBBJ/KMBBJ_BACKEND)
+- [Issues](https://github.com/KMBBJ/KMBBJ_BACKEND/issues)
+- [Project](https://github.com/orgs/KMBBJ/projects/2)
+- [Pull Requests](https://github.com/KMBBJ/KMBBJ_BACKEND/pulls)
 
 ---
