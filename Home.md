@@ -54,7 +54,7 @@
 - 네이밍 규칙: 클래스는 `CamelCase`, 메서드와 변수는 `camelCase`, 상수는 `UPPER_CASE`
 - 들여쓰기: 4 스페이스
 - Git 브랜치 전략: Git Flow 사용
-- 커밋 메시지 규칙: commit 컨벤션 사
+- 커밋 메시지 규칙: commit 컨벤션 사용
 
 ### 📚 문서 관리 방법
 **문서 관리:**
