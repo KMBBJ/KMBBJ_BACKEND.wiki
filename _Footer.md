@@ -4,6 +4,8 @@
 - ✨ [GitHub 커밋 컨벤션](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%E2%9C%A8-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%E2%9C%A8)
 - 🙏 [GitHub 브랜치 컨벤션](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%99%8F-%EA%B9%83%ED%97%88%EB%B8%8C-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98-%F0%9F%99%8F)
 - 🖥️ [Figma](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%96%A5%EF%B8%8F-Figma-%F0%9F%96%A5%EF%B8%8F)
+- 🧾 [기능 요구사항 정의서](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%A7%BE-%EA%B8%B0%EB%8A%A5%EC%A0%81-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%F0%9F%A7%BE)
+- 🤖 [ERD](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%AB%B7ERD%F0%9F%AB%B8)
 
 ## 💡 Useful Links
 
