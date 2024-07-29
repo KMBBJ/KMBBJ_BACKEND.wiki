@@ -51,7 +51,7 @@
 
 ### 📏 그라운드 룰
 **그라운드 룰:**
-- 네이밍 규칙: 클래스는 `CamelCase`, 메서드와 변수는 `camelCase`, 상수는 `UPPER_CASE`
+- 네이밍 규칙: 클래스는 `CamelCase`, 메서드와 변수는 `camelCase`, 상수는 `UPPER_CASE`, 디렉토리는 다 소문자
 - 들여쓰기: 4 스페이스
 - Git 브랜치 전략: Git Flow 사용
 - 커밋 메시지 규칙: commit 컨벤션 사용
