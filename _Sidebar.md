@@ -6,6 +6,7 @@
 - 🖥️ [Figma](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%96%A5%EF%B8%8F-Figma-%F0%9F%96%A5%EF%B8%8F)
 - 🧾 [기능 요구사항 정의서](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%A7%BE-%EA%B8%B0%EB%8A%A5%EC%A0%81-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%F0%9F%A7%BE)
 - 🤖 [ERD](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%F0%9F%AB%B7ERD%F0%9F%AB%B8)
+- 📖 [바이넌스 API 명세서](https://github.com/KMBBJ/KMBBJ_BACKEND/wiki/%EB%B0%94%EC%9D%B4%EB%84%8C%EC%8A%A4-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 💡 Useful Links
 
