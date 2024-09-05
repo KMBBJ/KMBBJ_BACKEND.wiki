@@ -3,6 +3,9 @@
 ### 🚀 프로젝트 링크
 🔗 [코인 관리 플랫폼 바로가기](http://coin.kmbbj.kro.kr/)
 
+### 프로젝트 명세서
+🔗 [프로젝트 명세서 링크](https://docs.google.com/document/d/1KX0Kbn4ihbbR6kKM-ylk11i59UHorm2UzM3qppvwxmc/edit)
+
 ### 💡 아이디어명
 **프로덕트 이름: 그때 살껄** 
 
