@@ -1,1 +1,1 @@
-🔗 [Figma 링크](https://www.figma.com/design/ABK89JfC6M74eCRO7msbwC/Untitled?node-id=0-1&t=SFX2LlwQuP0rH7A5-1)
+🔗 [Figma 링크](https://www.figma.com/design/C95kcV4GcZclsrD3uaiRPW/SimpleBalance?node-id=0-1&p=f&t=OYgoxQscRbvz0p8c-0)
